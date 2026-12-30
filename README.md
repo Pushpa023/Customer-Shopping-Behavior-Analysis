@@ -1,92 +1,168 @@
-# 👨🏻‍💻Customer Behavior Data Analyst Portfolio Project
-This project represents a complete, industry standard, end-to-end data analytics workflow, designed to mirror the real responsibilities of professional analysts in modern business environments. The project encompasses all critical stages of data analysis, from data preparation and modeling to insight generation, visualization, and reporting.
+# Customer Shopping Behavior Analysis
 
-This project is perfect for:
-- 📊 Data Analyst aspirants who want to build a strong **Portfolio Project** for interviews and LinkedIn
-- 📚 Anyone learning Python, SQL, and Power BI
-- 💼 Professionals preparing for interviews in Data Analytics, Data Science or Product Analytics roles
+## Project Overview
 
-# **🎥 Watch this [YouTube video](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3) to implement the full project from scratch:**  
-[![Advanced Data Analysis Portfolio Project using Retail Customer Data](https://github.com/user-attachments/assets/abbb6371-a0b2-4bec-a304-7c7da98658b6)](https://www.youtube.com/watch?v=x8dfQkKTyP0&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=2)
-🔗 *Link to Video:* [Watch on Youtube](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3)
+This project focuses on analyzing customer shopping behavior to identify purchasing patterns, customer preferences, product performance, and business opportunities.
 
+The project follows an end-to-end data analytics workflow, starting with data loading and cleaning in Python, followed by Exploratory Data Analysis (EDA), SQL-based analysis, and interactive dashboard development using Power BI.
 
-## 📌 Project Overview
-The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
+The goal is to transform raw customer shopping data into meaningful insights and actionable business recommendations.
 
-✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
+## Dataset
 
-✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
+**Dataset:** Customer Shopping Behavior
 
-✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+The dataset contains 3,900 customer records and 18 columns covering customer demographics, purchasing habits, product details, payment preferences, discounts, and customer feedback.
 
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
+Key attributes include:
+- Customer ID, Age, Gender and Location
+- Item Purchased and Product Category
+- Purchase Amount and Previous Purchases
+- Review Rating and Subscription Status
+- Shipping Type and Payment Method
+- Discount Applied and Promo Code Used
+- Season and Frequency of Purchases
 
-![Project Workflow](https://github.com/user-attachments/assets/8bbd5dc9-eb6c-40c1-8f19-c08b4107f654)
+## Tools and Technologies
 
-## 🛠️ How to Use This Project
+| Tool | Purpose |
+|---|---|
+| Python | Data analysis and preprocessing |
+| Pandas, NumPy | Data cleaning and manipulation |
+| Matplotlib, Seaborn | Exploratory data visualization |
+| PostgreSQL | Database management and SQL analysis |
+| MySQL | SQL querying and analysis |
+| SQL Server | SQL querying and analysis |
+| Power BI | Interactive dashboard development |
+| DAX | KPI calculations and measures |
+| Gamma | Presentation creation |
+| Jupyter Notebook | Python development environment |
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
-   ```
-2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
+## Project Workflow
 
-    This file contains:
+### 1. Data Loading
+- Imported the customer shopping dataset into Python using Pandas.
+- Examined the dataset structure, dimensions, and data types.
 
-      - Data Import
+### 2. Data Cleaning and Preprocessing
+- Checked for missing and duplicate records.
+- Identified and handled data inconsistencies.
+- Standardized column names and data formats.
+- Prepared the dataset for further analysis.
 
-      - Data exploration
+### 3. Exploratory Data Analysis (EDA)
+- Analyzed customer demographics and purchasing patterns.
+- Examined product categories and purchase preferences.
+- Explored customer ratings and subscription behavior.
+- Identified trends across seasons and purchasing frequencies.
 
-      - Data cleaning
+### 4. SQL Analysis
+- Loaded the processed dataset into a relational database.
+- Used SQL queries to answer business-related questions.
+- Applied aggregate functions, GROUP BY, HAVING, joins, subqueries, CTEs, and window functions.
+- Analyzed customer spending, product performance, and purchasing behavior.
 
-      - Connection to SQL Database
-  
-3. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
+### 5. Power BI Dashboard
+- Connected the analyzed dataset to Power BI.
+- Created calculated measures using DAX.
+- Designed interactive visualizations to track important business KPIs.
+- Presented customer trends and product insights through dashboard visuals.
 
-      - Create a database in SQL
+### 6. Reporting and Presentation
+- Summarized the analysis and key findings in a business report.
+- Created a project presentation using Gamma.
+- Highlighted business insights and recommendations for decision-making.
 
-      - Run Python code to load data into SQL database
-  
-      - Open **customer_behavior_sql_queries.sql**
-  
-      - Answer Business Questions using SQL Queries 
-      
-4. **Connect the SQL Database to Power BI**
+## Dashboard
 
-      - Open **customer_behavior_dashboard.pbix**
-   
-      - Create interactive dashboard in Power BI
-  
-6. **Create Project Report and Presentation**
+The Power BI dashboard provides an interactive view of customer shopping behavior.
 
-      - Create project report
-   
-      - Build presentation deck using Gamma AI
-  
-7. **Follow along with the YouTube video for full walkthrough. 👨‍💼**
+Key analysis areas include:
+- Customer purchase patterns
+- Product category performance
+- Sales and spending trends
+- Customer demographics
+- Subscription and discount behavior
+- Customer ratings and preferences
 
+**Dashboard File:** `customer_behavior_dashboard.pbix`
 
-## 📜 License
+## Key Results and Business Insights
 
-MIT — feel free to fork, star, and use in your portfolio.
+The analysis aims to help businesses:
 
-## 👨‍💻 About the Author
-Hey, I’m Amlan Mohanty, a Data Analyst & Content Creator.
-I break down complex data topics into simple, practical content that actually helps you land a job.
+- Understand customer purchasing preferences.
+- Identify popular product categories.
+- Evaluate the relationship between discounts and purchasing behavior.
+- Understand subscription and customer loyalty patterns.
+- Identify opportunities to improve customer engagement.
+- Support data-driven marketing and business decisions.
 
- ### 🚀 Stay Connected & Join my Data Community
-If you enjoyed this project and want to keep learning and growing as a data analyst, let’s stay in touch! I regularly share content around SQL, data analytics, portfolio projects, job tips, and more.
+## How to Run the Project
 
-🎥 YouTube: [Amlan Mohanty](https://www.youtube.com/@amlanmohanty1)
-- Beginner-friendly tutorials, real-world projects, job and career advice
+### Prerequisites
+Install the following tools:
+- Python
+- Jupyter Notebook
+- PostgreSQL / MySQL / SQL Server
+- Power BI Desktop
 
-📺 Instagram: [datacareerschool](https://www.instagram.com/datacareerschool/)
-- Quick SQL tips, data memes, and behind-the-scenes content
+### Steps
 
-💼 LinkedIn: [Amlan Mohanty](https://www.linkedin.com/in/amlanmohanty1/)
-- Let’s connect professionally and grow your data career
+**1. Clone the repository**
 
+```bash
+git clone YOUR_REPOSITORY_URL
+```
 
-## 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
+**2. Navigate to the project folder**
+
+```bash
+cd Customer-Shopping-Behavior-Analysis
+```
+
+**3. Install Python libraries**
+
+```bash
+pip install pandas numpy matplotlib seaborn sqlalchemy psycopg2-binary
+```
+
+**4. Open the Jupyter Notebook**
+
+```bash
+jupyter notebook
+```
+
+Open `Customer_Shopping_Behavior_Analysis.ipynb` and execute the notebook cells.
+
+**5. Database Analysis**
+
+- Set up your preferred SQL database.
+- Import the cleaned dataset.
+- Execute the SQL queries available in `customer_behavior_sql_queries.sql`.
+
+Note: Configure the appropriate database connection and driver for your selected database engine.
+
+**6. Open the Power BI Dashboard**
+
+Open `customer_behavior_dashboard.pbix` in Power BI Desktop and configure the data source if required.
+
+## Project Files
+
+| File | Description |
+|---|---|
+| `customer_shopping_behavior.csv` | Customer shopping dataset |
+| `Customer_Shopping_Behavior_Analysis.ipynb` | Python analysis notebook |
+| `customer_behavior_sql_queries.sql` | SQL analysis queries |
+| `customer_behavior_dashboard.pbix` | Power BI dashboard |
+| `Business Problem Document.pdf` | Business problem definition |
+| `Customer Shopping Behavior Analysis.pdf` | Analysis report |
+| `Customer-Shopping-Behavior-Analysis.pptx` | Project presentation |
+| `README.md` | Project documentation |
+
+## Conclusion
+
+This project demonstrates an end-to-end data analytics workflow, combining Python, SQL, and Power BI to analyze customer shopping behavior and derive meaningful business insights.
+
+It showcases practical applications of data cleaning, exploratory analysis, database querying, data visualization, and business reporting.
+
